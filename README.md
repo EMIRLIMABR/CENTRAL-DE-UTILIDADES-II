@@ -1,2 +1,8 @@
 # WEB-PROGRAMMING-I
 Repositório dedicado ao estudo e desenvolvimento de páginas web, laboratórios práticos de código e fundamentos de HTML, CSS e JavaScript.
+
+Integração das ferramentas com a página Web; Foram criados na ferramenta: ● Criar campos de entrada e formulários adequados para cada ferramenta. ● Utilização de JavaScript para selecionar e manipular os elementos HTML. ● Associar eventos aos elementos da página para executar as operações. ● Apresentar os resultados diretamente na interface, sem utilizar alert(). ● Validar os dados informados pelo usuário e apresentar mensagens de orientação quando necessário. ● Organize uma página para facilitar a navegação e a utilização das quatro ferramentas.
+
+Evolução do Divisor de Despesas; A ferramenta deverá permitir que o usuário: ● Informe a descrição e o valor de uma despesa. ● Adicionar despesas à lista apresentada na página. ● Visualizar individualmente as despesas cadastradas. ● Remova despesas da lista, quando necessário. ● Visualize o total das despesas e o valor que cada participante deverá pagar. ● Atualizar os valores apresentados sempre que houver uma despesa para adicionais ou removidos.
+
+Etapa de entrega da atividade: ● A estrutura de arquivos e o repositório GitHub utilizados nas etapas anteriores. ● Nesta etapa, as entradas e saídas das ferramentas devem ser realizadas diretamente pela interface da página, atualizando o uso de prompt() e alert(). ● As quatro ferramentas foram integradas à página e estão funcionando corretamente. ● As operações foram organizadas utilizando normas de usabilidade e higiene visual para que o usuário possa identificar e utilizar cada ferramenta. ● Por fim o repositório foi postado na página da atividade.
