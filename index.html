@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Central de Utilidades</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo">
+  <div class="container cabecalho-conteudo">
+    <img src="Logo.jpg.webp" alt="Logo Utility Hub - Central de Utilidades" class="logo-site" />
+    <div class="cabecalho-texto">
+      <h1>Central de Utilidades</h1>
+      <p>Ferramentas práticas para cálculos financeiros e divisão de gastos no dia a dia.</p>
+    </div>
+  </div>
+</header>
+
+  <main class="container">
+    <section class="introducao">
+      <h2>Escolha uma ferramenta</h2>
+      <p>Preencha os campos de cada cartão para obter os resultados instantaneamente.</p>
+    </section>
+
+    <section class="grade-ferramentas">
+      <!-- 1. Calculadora de Descontos -->
+      <article class="card">
+        <h3>Calculadora de Descontos</h3>
+        <p class="descricao">Descubra o valor economizado e o preço final com desconto.</p>
+
+        <label for="preco-original">Preço original (R$)</label>
+        <input type="number" id="preco-original" placeholder="Ex: 250.00" step="0.01" min="0" />
+
+        <label for="percentual-desconto">Desconto (%)</label>
+        <input type="number" id="percentual-desconto" placeholder="Ex: 15" step="0.1" min="0" max="100" />
+
+        <button type="button" onclick="calcularDesconto()">Calcular Desconto</button>
+        <div class="resultado" id="resultado-desconto"></div>
+      </article>
+
+      <!-- 2. Calculadora de Parcelas -->
+      <article class="card">
+        <h3>Calculadora de Parcelas</h3>
+        <p class="descricao">Calcule o valor mensal de uma compra sem juros.</p>
+
+        <label for="valor-compra">Valor total da compra (R$)</label>
+        <input type="number" id="valor-compra" placeholder="Ex: 1200.00" step="0.01" min="0" />
+
+        <label for="qtd-parcelas">Número de parcelas</label>
+        <input type="number" id="qtd-parcelas" placeholder="Ex: 6" min="1" step="1" />
+
+        <button type="button" onclick="calcularParcelas()">Calcular Parcelas</button>
+        <div class="resultado" id="resultado-parcelas"></div>
+      </article>
+
+      <!-- 3. Simulador de Investimentos -->
+      <article class="card">
+        <h3>Simulador de Investimentos</h3>
+        <p class="descricao">Projete o montante acumulado com juros compostos e aportes mensais.</p>
+
+        <label for="valor-inicial">Valor inicial (R$)</label>
+        <input type="number" id="valor-inicial" placeholder="Ex: 1000.00" step="0.01" min="0" />
+
+        <label for="aporte-mensal">Aporte mensal (R$)</label>
+        <input type="number" id="aporte-mensal" placeholder="Ex: 200.00" step="0.01" min="0" />
+
+        <label for="taxa-mensal">Taxa de rendimento mensal (%)</label>
+        <input type="number" id="taxa-mensal" placeholder="Ex: 0.8" step="0.01" min="0" />
+
+        <label for="meses-investimento">Tempo (meses)</label>
+        <input type="number" id="meses-investimento" placeholder="Ex: 12" min="1" step="1" />
+
+        <button type="button" onclick="simularInvestimento()">Simular</button>
+        <div class="resultado" id="resultado-investimento"></div>
+      </article>
+
+      <!-- 4. Divisor de Despesas -->
+      <article class="card">
+        <h3>Divisor de Despesas</h3>
+        <p class="descricao">Adicione gastos e divida igualmente entre os participantes.</p>
+
+        <div class="linha-despesa">
+          <input type="text" id="descricao-despesa" placeholder="Descrição (ex: Pizza)" />
+          <input type="number" id="valor-despesa" placeholder="Valor (R$)" step="0.01" min="0" />
+          <button type="button" class="btn-secundario" onclick="adicionarDespesa()">+</button>
+        </div>
+
+        <ul id="lista-despesas" class="lista-despesas"></ul>
+
+        <label for="qtd-pessoas">Quantidade de pessoas</label>
+        <input type="number" id="qtd-pessoas" placeholder="Ex: 4" min="1" step="1" />
+
+        <div class="acoes-grupo">
+  <button type="button" onclick="dividirDespesas()">Dividir Conta</button>
+  <button type="button" onclick="consultarHistorico()">Ver Histórico (Últimas 2)</button>
+  <button type="button" class="btn-limpar" onclick="limparDespesas()">Limpar</button>
+</div>
+
+        <div class="resultado" id="resultado-despesas"></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>© 2026 Emir Lima - Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

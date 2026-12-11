@@ -1,0 +1,262 @@
+/* ==========================================
+   1. Variáveis e Reset Global
+   ========================================== */
+:root {
+  --cor-primaria: #007649;
+  --cor-secundaria: #0d9b64;
+  --cor-fundo: #f1f5f9;
+  --cor-card: #ffffff;
+  --cor-texto: #1e293b;
+  --cor-suave: #64748b;
+  --cor-borda: #cbd5e1;
+  --cor-destaque: #eff6ff;
+  --cor-button: #007649;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ==========================================
+   2. Cabeçalho (Alinhado à Esquerda)
+   ========================================== */
+.topo {
+  background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+  color: #fff;
+  padding: 1.8rem 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.cabecalho-conteudo {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  padding: 0 24px;
+  width: 100%;
+}
+
+.logo-site {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  flex-shrink: 0;
+}
+
+.cabecalho-texto {
+  text-align: left;
+}
+
+.topo h1 {
+  font-size: 2rem;
+  margin-bottom: 0.4rem;
+}
+
+.topo p {
+  opacity: 0.9;
+  font-size: 1rem;
+}
+
+/* ==========================================
+   3. Conteúdo Principal e Grade 2x2 Centralizada
+   ========================================== */
+.container {
+  width: 90%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+main {
+  flex: 1;
+  padding: 2rem 0;
+}
+
+.introducao {
+  text-align: center;
+  margin-bottom: 1.8rem;
+}
+
+.introducao h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.3rem;
+}
+
+.introducao p {
+  color: var(--cor-suave);
+}
+
+.grade-ferramentas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  justify-content: center;
+  align-items: start;
+}
+
+/* ==========================================
+   4. Cartões e Formulários
+   ========================================== */
+.card {
+  background-color: var(--cor-card);
+  border: 1px solid var(--cor-borda);
+  border-radius: 10px;
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.05);
+}
+
+.card h3 {
+  color: var(--cor-primaria);
+  margin-bottom: 0.35rem;
+}
+
+.card .descricao {
+  font-size: 0.9rem;
+  color: var(--cor-suave);
+  margin-bottom: 1rem;
+}
+
+label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--cor-borda);
+  border-radius: 6px;
+  margin-bottom: 0.8rem;
+  font-size: 0.95rem;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--cor-secundaria);
+}
+
+button {
+  background-color: var(--cor-button);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.65rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+button:hover {
+  background-color: var(--cor-primaria);
+  opacity: 0.92;
+}
+
+/* ==========================================
+   5. Componentes Específicos (Divisor e Resultados)
+   ========================================== */
+.linha-despesa {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.linha-despesa input {
+  margin-bottom: 0;
+}
+
+.btn-secundario {
+  padding: 0 0.9rem;
+  font-size: 1.2rem;
+}
+
+.lista-despesas {
+  list-style: none;
+  max-height: 110px;
+  overflow-y: auto;
+  margin-bottom: 0.8rem;
+  font-size: 0.88rem;
+}
+
+.lista-despesas li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.3rem 0.4rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.acoes-grupo {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.acoes-grupo button {
+  flex: 1;
+}
+
+.btn-limpar {
+  background-color: #64748b;
+}
+
+.btn-limpar:hover {
+  background-color: #475569;
+}
+
+.resultado {
+  margin-top: 0.9rem;
+  padding: 0.75rem;
+  background-color: var(--cor-destaque);
+  border-left: 4px solid var(--cor-secundaria);
+  border-radius: 6px;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  display: none;
+}
+
+.resultado.ativo {
+  display: block;
+}
+
+/* ==========================================
+   6. Rodapé e Responsividade
+   ========================================== */
+.rodape {
+  background-color: #007649;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 1.2rem 0;
+  font-size: 0.88rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  .grade-ferramentas {
+    grid-template-columns: 1fr;
+  }
+
+  .cabecalho-conteudo {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cabecalho-texto {
+    text-align: center;
+  }
+}
